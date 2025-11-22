@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SymSharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+288cc6409b0fd48a313810ef7ef9feb436373f6e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3ba249c5c3d97409220721d32531325fb5e6be3")]
 [assembly: System.Reflection.AssemblyProductAttribute("SymSharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SymSharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

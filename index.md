@@ -2,10 +2,14 @@
 _layout: landing
 ---
 
-# This is the **HOMEPAGE**.
+# Welcome to **SymSharp**
 
-Refer to [Markdown](http://daringfireball.net/projects/markdown/) for how to write markdown files.
+A modern C# library for **symbolic math expressions, algebra, and differentiation**.  
+Build, manipulate, and evaluate math expressions with ease.
 
-## Quick Start Notes:
+## Quick Note
 
-1. Add images to the *images* folder if the file is referencing an image.
+This library is **STILL IN DEVELOPMENT**, and thus is not *production-ready* quite yet. If you're going to use this in production, make sure to:
+
+* Credit and Link to the repository on GitHub (https://github.com/GreatCoder1000/SymSharp)
+* Test ***THOROUGHLY*** to make sure it handles all cases of interest
