@@ -65,8 +65,8 @@ public class MultiplyOperator : IBinaryOperator
             return new Scalar(0);
         }
 
-        // Case: reorder Scalar * Variable → Variable * Scalar
-        if (simplifiedLeft is Scalar && simplifiedRight is Variable)
+        // Case: reorder Variable * Scalar → Scalar * Variable
+        if (simplifiedLeft is Variable && simplifiedRight is Scalar)
         {
             return new MultiplyOperator(simplifiedRight, simplifiedLeft);
         }
