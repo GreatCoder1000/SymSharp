@@ -1,0 +1,14 @@
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\bin\Debug\net9.0\SymSharp.exe
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\bin\Debug\net9.0\SymSharp.deps.json
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\bin\Debug\net9.0\SymSharp.runtimeconfig.json
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\bin\Debug\net9.0\SymSharp.dll
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\bin\Debug\net9.0\SymSharp.pdb
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\SymSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\SymSharp.AssemblyInfoInputs.cache
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\SymSharp.AssemblyInfo.cs
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\SymSharp.csproj.CoreCompileInputs.cache
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\SymSharp.dll
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\refint\SymSharp.dll
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\SymSharp.pdb
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\SymSharp.genruntimeconfig.cache
+C:\Users\Gard\Desktop\MyCode\2026\csharp\MathNet\obj\Debug\net9.0\ref\SymSharp.dll
