@@ -1,0 +1,136 @@
+### YamlMime:ManagedReference
+items:
+- uid: SymSharp.IMathExpression
+  commentId: T:SymSharp.IMathExpression
+  id: IMathExpression
+  parent: SymSharp
+  children:
+  - SymSharp.IMathExpression.Derivative(System.String)
+  - SymSharp.IMathExpression.Simplified
+  langs:
+  - csharp
+  - vb
+  name: IMathExpression
+  nameWithType: IMathExpression
+  fullName: SymSharp.IMathExpression
+  type: Interface
+  source:
+    remote:
+      path: IMathExpression.cs
+      branch: main
+      repo: https://github.com/GreatCoder1000/SymSharp.git
+    id: IMathExpression
+    path: IMathExpression.cs
+    startLine: 2
+  assemblies:
+  - SymSharp
+  namespace: SymSharp
+  syntax:
+    content: public interface IMathExpression
+    content.vb: Public Interface IMathExpression
+- uid: SymSharp.IMathExpression.Simplified
+  commentId: M:SymSharp.IMathExpression.Simplified
+  id: Simplified
+  parent: SymSharp.IMathExpression
+  langs:
+  - csharp
+  - vb
+  name: Simplified()
+  nameWithType: IMathExpression.Simplified()
+  fullName: SymSharp.IMathExpression.Simplified()
+  type: Method
+  source:
+    remote:
+      path: IMathExpression.cs
+      branch: main
+      repo: https://github.com/GreatCoder1000/SymSharp.git
+    id: Simplified
+    path: IMathExpression.cs
+    startLine: 4
+  assemblies:
+  - SymSharp
+  namespace: SymSharp
+  syntax:
+    content: IMathExpression Simplified()
+    return:
+      type: SymSharp.IMathExpression
+    content.vb: Function Simplified() As IMathExpression
+  overload: SymSharp.IMathExpression.Simplified*
+- uid: SymSharp.IMathExpression.Derivative(System.String)
+  commentId: M:SymSharp.IMathExpression.Derivative(System.String)
+  id: Derivative(System.String)
+  parent: SymSharp.IMathExpression
+  langs:
+  - csharp
+  - vb
+  name: Derivative(string)
+  nameWithType: IMathExpression.Derivative(string)
+  fullName: SymSharp.IMathExpression.Derivative(string)
+  type: Method
+  source:
+    remote:
+      path: IMathExpression.cs
+      branch: main
+      repo: https://github.com/GreatCoder1000/SymSharp.git
+    id: Derivative
+    path: IMathExpression.cs
+    startLine: 5
+  assemblies:
+  - SymSharp
+  namespace: SymSharp
+  syntax:
+    content: IMathExpression Derivative(string varname)
+    parameters:
+    - id: varname
+      type: System.String
+    return:
+      type: SymSharp.IMathExpression
+    content.vb: Function Derivative(varname As String) As IMathExpression
+  overload: SymSharp.IMathExpression.Derivative*
+  nameWithType.vb: IMathExpression.Derivative(String)
+  fullName.vb: SymSharp.IMathExpression.Derivative(String)
+  name.vb: Derivative(String)
+references:
+- uid: SymSharp
+  commentId: N:SymSharp
+  href: SymSharp.html
+  name: SymSharp
+  nameWithType: SymSharp
+  fullName: SymSharp
+- uid: SymSharp.IMathExpression.Simplified*
+  commentId: Overload:SymSharp.IMathExpression.Simplified
+  href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Simplified
+  name: Simplified
+  nameWithType: IMathExpression.Simplified
+  fullName: SymSharp.IMathExpression.Simplified
+- uid: SymSharp.IMathExpression
+  commentId: T:SymSharp.IMathExpression
+  parent: SymSharp
+  href: SymSharp.IMathExpression.html
+  name: IMathExpression
+  nameWithType: IMathExpression
+  fullName: SymSharp.IMathExpression
+- uid: SymSharp.IMathExpression.Derivative*
+  commentId: Overload:SymSharp.IMathExpression.Derivative
+  href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Derivative_System_String_
+  name: Derivative
+  nameWithType: IMathExpression.Derivative
+  fullName: SymSharp.IMathExpression.Derivative
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

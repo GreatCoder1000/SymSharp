@@ -1,0 +1,87 @@
+{
+  "README.html": {
+    "href": "README.html",
+    "title": "SymSharp.NET | SymSharp",
+    "summary": "SymSharp.NET Advanced math stuff. No more struggling with derivatives."
+  },
+  "api/SymSharp.AddOperator.html": {
+    "href": "api/SymSharp.AddOperator.html",
+    "title": "Class AddOperator | SymSharp",
+    "summary": "Class AddOperator Namespace SymSharp Assembly SymSharp.dll public class AddOperator : IBinaryOperator, IMathExpression Inheritance object AddOperator Implements IBinaryOperator IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors AddOperator(IMathExpression, IMathExpression) public AddOperator(IMathExpression left, IMathExpression right) Parameters left IMathExpression right IMathExpression Properties Left public IMathExpression Left { get; } Property Value IMathExpression Right public IMathExpression Right { get; } Property Value IMathExpression Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.DivideOperator.html": {
+    "href": "api/SymSharp.DivideOperator.html",
+    "title": "Class DivideOperator | SymSharp",
+    "summary": "Class DivideOperator Namespace SymSharp Assembly SymSharp.dll public class DivideOperator : IBinaryOperator, IMathExpression Inheritance object DivideOperator Implements IBinaryOperator IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors DivideOperator(IMathExpression, IMathExpression) public DivideOperator(IMathExpression left, IMathExpression right) Parameters left IMathExpression right IMathExpression Properties Left public IMathExpression Left { get; } Property Value IMathExpression Right public IMathExpression Right { get; } Property Value IMathExpression Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.IBinaryOperator.html": {
+    "href": "api/SymSharp.IBinaryOperator.html",
+    "title": "Interface IBinaryOperator | SymSharp",
+    "summary": "Interface IBinaryOperator Namespace SymSharp Assembly SymSharp.dll public interface IBinaryOperator : IMathExpression Inherited Members IMathExpression.Simplified() IMathExpression.Derivative(string)"
+  },
+  "api/SymSharp.IMathExpression.html": {
+    "href": "api/SymSharp.IMathExpression.html",
+    "title": "Interface IMathExpression | SymSharp",
+    "summary": "Interface IMathExpression Namespace SymSharp Assembly SymSharp.dll public interface IMathExpression Methods Derivative(string) IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() IMathExpression Simplified() Returns IMathExpression"
+  },
+  "api/SymSharp.IScalar.html": {
+    "href": "api/SymSharp.IScalar.html",
+    "title": "Interface IScalar | SymSharp",
+    "summary": "Interface IScalar Namespace SymSharp Assembly SymSharp.dll public interface IScalar : IMathExpression Inherited Members IMathExpression.Simplified() IMathExpression.Derivative(string) Methods ToDouble() double ToDouble() Returns double ToString() string ToString() Returns string"
+  },
+  "api/SymSharp.IUnaryOperator.html": {
+    "href": "api/SymSharp.IUnaryOperator.html",
+    "title": "Interface IUnaryOperator | SymSharp",
+    "summary": "Interface IUnaryOperator Namespace SymSharp Assembly SymSharp.dll public interface IUnaryOperator : IMathExpression Inherited Members IMathExpression.Simplified() IMathExpression.Derivative(string)"
+  },
+  "api/SymSharp.LogOperator.html": {
+    "href": "api/SymSharp.LogOperator.html",
+    "title": "Class LogOperator | SymSharp",
+    "summary": "Class LogOperator Namespace SymSharp Assembly SymSharp.dll public class LogOperator : IUnaryOperator, IMathExpression Inheritance object LogOperator Implements IUnaryOperator IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors LogOperator(IMathExpression) public LogOperator(IMathExpression inner) Parameters inner IMathExpression Properties Inner public IMathExpression Inner { get; } Property Value IMathExpression Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.MultiplyOperator.html": {
+    "href": "api/SymSharp.MultiplyOperator.html",
+    "title": "Class MultiplyOperator | SymSharp",
+    "summary": "Class MultiplyOperator Namespace SymSharp Assembly SymSharp.dll public class MultiplyOperator : IBinaryOperator, IMathExpression Inheritance object MultiplyOperator Implements IBinaryOperator IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors MultiplyOperator(IMathExpression, IMathExpression) public MultiplyOperator(IMathExpression left, IMathExpression right) Parameters left IMathExpression right IMathExpression Properties Left public IMathExpression Left { get; } Property Value IMathExpression Right public IMathExpression Right { get; } Property Value IMathExpression Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.PowerOperator.html": {
+    "href": "api/SymSharp.PowerOperator.html",
+    "title": "Class PowerOperator | SymSharp",
+    "summary": "Class PowerOperator Namespace SymSharp Assembly SymSharp.dll public class PowerOperator : IMathExpression Inheritance object PowerOperator Implements IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors PowerOperator(IMathExpression, IMathExpression) public PowerOperator(IMathExpression left, IMathExpression right) Parameters left IMathExpression right IMathExpression Properties Left public IMathExpression Left { get; } Property Value IMathExpression Right public IMathExpression Right { get; } Property Value IMathExpression Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.Scalar.html": {
+    "href": "api/SymSharp.Scalar.html",
+    "title": "Class Scalar | SymSharp",
+    "summary": "Class Scalar Namespace SymSharp Assembly SymSharp.dll public class Scalar : IScalar, IMathExpression Inheritance object Scalar Implements IScalar IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors Scalar(double) public Scalar(double v) Parameters v double Properties Value public double Value { get; } Property Value double Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToDouble() public double ToDouble() Returns double ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.SubtractOperator.html": {
+    "href": "api/SymSharp.SubtractOperator.html",
+    "title": "Class SubtractOperator | SymSharp",
+    "summary": "Class SubtractOperator Namespace SymSharp Assembly SymSharp.dll public class SubtractOperator : IBinaryOperator, IMathExpression Inheritance object SubtractOperator Implements IBinaryOperator IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors SubtractOperator(IMathExpression, IMathExpression) public SubtractOperator(IMathExpression left, IMathExpression right) Parameters left IMathExpression right IMathExpression Properties Left public IMathExpression Left { get; } Property Value IMathExpression Right public IMathExpression Right { get; } Property Value IMathExpression Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.Variable.html": {
+    "href": "api/SymSharp.Variable.html",
+    "title": "Class Variable | SymSharp",
+    "summary": "Class Variable Namespace SymSharp Assembly SymSharp.dll public class Variable : IMathExpression Inheritance object Variable Implements IMathExpression Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) Constructors Variable(string) public Variable(string theName) Parameters theName string Properties Name public string Name { get; } Property Value string Methods Derivative(string) public IMathExpression Derivative(string varname) Parameters varname string Returns IMathExpression Simplified() public IMathExpression Simplified() Returns IMathExpression ToString() Returns a string that represents the current object. public override string ToString() Returns string A string that represents the current object."
+  },
+  "api/SymSharp.html": {
+    "href": "api/SymSharp.html",
+    "title": "Namespace SymSharp | SymSharp",
+    "summary": "Namespace SymSharp Classes AddOperator DivideOperator LogOperator MultiplyOperator PowerOperator Scalar SubtractOperator Variable Interfaces IBinaryOperator IMathExpression IScalar IUnaryOperator"
+  },
+  "docs/getting-started.html": {
+    "href": "docs/getting-started.html",
+    "title": "Getting Started | SymSharp",
+    "summary": "Getting Started"
+  },
+  "docs/introduction.html": {
+    "href": "docs/introduction.html",
+    "title": "Introduction | SymSharp",
+    "summary": "Introduction"
+  },
+  "index.html": {
+    "href": "index.html",
+    "title": "This is the HOMEPAGE. | SymSharp",
+    "summary": "This is the HOMEPAGE. Refer to Markdown for how to write markdown files. Quick Start Notes: Add images to the images folder if the file is referencing an image."
+  }
+}

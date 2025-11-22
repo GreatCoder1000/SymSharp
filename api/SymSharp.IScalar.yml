@@ -1,0 +1,194 @@
+### YamlMime:ManagedReference
+items:
+- uid: SymSharp.IScalar
+  commentId: T:SymSharp.IScalar
+  id: IScalar
+  parent: SymSharp
+  children:
+  - SymSharp.IScalar.ToDouble
+  - SymSharp.IScalar.ToString
+  langs:
+  - csharp
+  - vb
+  name: IScalar
+  nameWithType: IScalar
+  fullName: SymSharp.IScalar
+  type: Interface
+  source:
+    remote:
+      path: IScalar.cs
+      branch: main
+      repo: https://github.com/GreatCoder1000/SymSharp.git
+    id: IScalar
+    path: IScalar.cs
+    startLine: 2
+  assemblies:
+  - SymSharp
+  namespace: SymSharp
+  syntax:
+    content: 'public interface IScalar : IMathExpression'
+    content.vb: Public Interface IScalar Inherits IMathExpression
+  inheritedMembers:
+  - SymSharp.IMathExpression.Simplified
+  - SymSharp.IMathExpression.Derivative(System.String)
+- uid: SymSharp.IScalar.ToDouble
+  commentId: M:SymSharp.IScalar.ToDouble
+  id: ToDouble
+  parent: SymSharp.IScalar
+  langs:
+  - csharp
+  - vb
+  name: ToDouble()
+  nameWithType: IScalar.ToDouble()
+  fullName: SymSharp.IScalar.ToDouble()
+  type: Method
+  source:
+    remote:
+      path: IScalar.cs
+      branch: main
+      repo: https://github.com/GreatCoder1000/SymSharp.git
+    id: ToDouble
+    path: IScalar.cs
+    startLine: 4
+  assemblies:
+  - SymSharp
+  namespace: SymSharp
+  syntax:
+    content: double ToDouble()
+    return:
+      type: System.Double
+    content.vb: Function ToDouble() As Double
+  overload: SymSharp.IScalar.ToDouble*
+- uid: SymSharp.IScalar.ToString
+  commentId: M:SymSharp.IScalar.ToString
+  id: ToString
+  parent: SymSharp.IScalar
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: IScalar.ToString()
+  fullName: SymSharp.IScalar.ToString()
+  type: Method
+  source:
+    remote:
+      path: IScalar.cs
+      branch: main
+      repo: https://github.com/GreatCoder1000/SymSharp.git
+    id: ToString
+    path: IScalar.cs
+    startLine: 5
+  assemblies:
+  - SymSharp
+  namespace: SymSharp
+  syntax:
+    content: string ToString()
+    return:
+      type: System.String
+    content.vb: Function ToString() As String
+  overload: SymSharp.IScalar.ToString*
+references:
+- uid: SymSharp
+  commentId: N:SymSharp
+  href: SymSharp.html
+  name: SymSharp
+  nameWithType: SymSharp
+  fullName: SymSharp
+- uid: SymSharp.IMathExpression.Simplified
+  commentId: M:SymSharp.IMathExpression.Simplified
+  parent: SymSharp.IMathExpression
+  href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Simplified
+  name: Simplified()
+  nameWithType: IMathExpression.Simplified()
+  fullName: SymSharp.IMathExpression.Simplified()
+  spec.csharp:
+  - uid: SymSharp.IMathExpression.Simplified
+    name: Simplified
+    href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Simplified
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SymSharp.IMathExpression.Simplified
+    name: Simplified
+    href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Simplified
+  - name: (
+  - name: )
+- uid: SymSharp.IMathExpression.Derivative(System.String)
+  commentId: M:SymSharp.IMathExpression.Derivative(System.String)
+  parent: SymSharp.IMathExpression
+  isExternal: true
+  href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Derivative_System_String_
+  name: Derivative(string)
+  nameWithType: IMathExpression.Derivative(string)
+  fullName: SymSharp.IMathExpression.Derivative(string)
+  nameWithType.vb: IMathExpression.Derivative(String)
+  fullName.vb: SymSharp.IMathExpression.Derivative(String)
+  name.vb: Derivative(String)
+  spec.csharp:
+  - uid: SymSharp.IMathExpression.Derivative(System.String)
+    name: Derivative
+    href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Derivative_System_String_
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: SymSharp.IMathExpression.Derivative(System.String)
+    name: Derivative
+    href: SymSharp.IMathExpression.html#SymSharp_IMathExpression_Derivative_System_String_
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: SymSharp.IMathExpression
+  commentId: T:SymSharp.IMathExpression
+  parent: SymSharp
+  href: SymSharp.IMathExpression.html
+  name: IMathExpression
+  nameWithType: IMathExpression
+  fullName: SymSharp.IMathExpression
+- uid: SymSharp.IScalar.ToDouble*
+  commentId: Overload:SymSharp.IScalar.ToDouble
+  href: SymSharp.IScalar.html#SymSharp_IScalar_ToDouble
+  name: ToDouble
+  nameWithType: IScalar.ToDouble
+  fullName: SymSharp.IScalar.ToDouble
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: SymSharp.IScalar.ToString*
+  commentId: Overload:SymSharp.IScalar.ToString
+  href: SymSharp.IScalar.html#SymSharp_IScalar_ToString
+  name: ToString
+  nameWithType: IScalar.ToString
+  fullName: SymSharp.IScalar.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String

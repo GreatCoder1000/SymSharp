@@ -1,0 +1,43 @@
+### YamlMime:TableOfContent
+items:
+- uid: SymSharp
+  name: SymSharp
+  type: Namespace
+  items:
+  - uid: SymSharp.AddOperator
+    name: AddOperator
+    type: Class
+  - uid: SymSharp.DivideOperator
+    name: DivideOperator
+    type: Class
+  - uid: SymSharp.IBinaryOperator
+    name: IBinaryOperator
+    type: Interface
+  - uid: SymSharp.IMathExpression
+    name: IMathExpression
+    type: Interface
+  - uid: SymSharp.IScalar
+    name: IScalar
+    type: Interface
+  - uid: SymSharp.IUnaryOperator
+    name: IUnaryOperator
+    type: Interface
+  - uid: SymSharp.LogOperator
+    name: LogOperator
+    type: Class
+  - uid: SymSharp.MultiplyOperator
+    name: MultiplyOperator
+    type: Class
+  - uid: SymSharp.PowerOperator
+    name: PowerOperator
+    type: Class
+  - uid: SymSharp.Scalar
+    name: Scalar
+    type: Class
+  - uid: SymSharp.SubtractOperator
+    name: SubtractOperator
+    type: Class
+  - uid: SymSharp.Variable
+    name: Variable
+    type: Class
+memberLayout: SamePage
