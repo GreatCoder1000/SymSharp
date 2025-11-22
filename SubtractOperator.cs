@@ -1,24 +1,52 @@
 namespace SymSharp;
 
+/// <summary>
+/// Represents binary subtraction between two expressions.
+/// </summary>
 public class SubtractOperator : IBinaryOperator
 {
+    /// <summary>
+    /// The left operand.
+    /// </summary>
     private readonly IMathExpression left;
+
+    /// <summary>
+    /// The right operand.
+    /// </summary>
     private readonly IMathExpression right;
 
+    /// <summary>
+    /// Gets the left operand.
+    /// </summary>
     public IMathExpression Left => left;
+
+    /// <summary>
+    /// Gets the right operand.
+    /// </summary>
     public IMathExpression Right => right;
 
+    /// <summary>
+    /// Constructs a subtraction operator with the specified operands.
+    /// </summary>
+    /// <param name="left">Left operand.</param>
+    /// <param name="right">Right operand.</param>
     public SubtractOperator(IMathExpression left, IMathExpression right)
     {
         this.left = left;
         this.right = right;
     }
 
+    /// <summary>
+    /// Returns a textual representation of the subtraction.
+    /// </summary>
     public override string ToString()
     {
         return $"{Left} - {Right}";
     }
 
+    /// <summary>
+    /// Simplifies the subtraction expression by applying algebraic and constant-folding rules.
+    /// </summary>
     public IMathExpression Simplified()
     {
         IMathExpression simplifiedLeft = Left.Simplified();
@@ -85,6 +113,10 @@ public class SubtractOperator : IBinaryOperator
         return new SubtractOperator(simplifiedLeft, simplifiedRight);
     }
 
+    /// <summary>
+    /// The derivative of a difference is the difference of derivatives.
+    /// </summary>
+    /// <param name="varname">The variable name to differentiate with respect to.</param>
     public IMathExpression Derivative(string varname)
     {
         return new SubtractOperator(Left.Derivative(varname), Right.Derivative(varname)).Simplified();

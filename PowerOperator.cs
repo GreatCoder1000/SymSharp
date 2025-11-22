@@ -1,24 +1,52 @@
 namespace SymSharp;
 
+/// <summary>
+/// Represents exponentiation: base ^ exponent.
+/// </summary>
 public class PowerOperator : IMathExpression
 {
+    /// <summary>
+    /// The base expression.
+    /// </summary>
     private readonly IMathExpression left;
+
+    /// <summary>
+    /// The exponent expression.
+    /// </summary>
     private readonly IMathExpression right;
 
+    /// <summary>
+    /// Gets the base (left operand).
+    /// </summary>
     public IMathExpression Left => left;   // the base
+
+    /// <summary>
+    /// Gets the exponent (right operand).
+    /// </summary>
     public IMathExpression Right => right; // the exponent
 
+    /// <summary>
+    /// Constructs a power operator with the given base and exponent.
+    /// </summary>
+    /// <param name="left">The base expression.</param>
+    /// <param name="right">The exponent expression.</param>
     public PowerOperator(IMathExpression left, IMathExpression right)
     {
         this.left = left;
         this.right = right;
     }
 
+    /// <summary>
+    /// Returns a textual representation of the power expression.
+    /// </summary>
     public override string ToString()
     {
         return $"{Left}^{Right}";
     }
 
+    /// <summary>
+    /// Simplifies the power expression applying constant evaluation and trivial exponent rules.
+    /// </summary>
     public IMathExpression Simplified()
     {
         IMathExpression simplifiedLeft = Left.Simplified();
@@ -45,6 +73,11 @@ public class PowerOperator : IMathExpression
         return new PowerOperator(simplifiedLeft, simplifiedRight);
     }
 
+    /// <summary>
+    /// Computes the derivative of the power expression.
+    /// Handles simple power rule when exponent is a scalar and the general logarithmic differentiation otherwise.
+    /// </summary>
+    /// <param name="varname">The variable name to differentiate with respect to.</param>
     public IMathExpression Derivative(string varname)
     {
         // Power rule: d/dx (f(x)^n) = n * f(x)^(n-1) * f'(x), only if exponent is scalar

@@ -1,24 +1,52 @@
 namespace SymSharp;
 
+/// <summary>
+/// Represents binary division between two expressions (left / right).
+/// </summary>
 public class DivideOperator : IBinaryOperator
 {
+    /// <summary>
+    /// The left operand (numerator).
+    /// </summary>
     private readonly IMathExpression left;
+
+    /// <summary>
+    /// The right operand (denominator).
+    /// </summary>
     private readonly IMathExpression right;
 
+    /// <summary>
+    /// Gets the numerator expression.
+    /// </summary>
     public IMathExpression Left => left;
+
+    /// <summary>
+    /// Gets the denominator expression.
+    /// </summary>
     public IMathExpression Right => right;
 
+    /// <summary>
+    /// Constructs a division operator with the specified numerator and denominator.
+    /// </summary>
+    /// <param name="left">Numerator.</param>
+    /// <param name="right">Denominator.</param>
     public DivideOperator(IMathExpression left, IMathExpression right)
     {
         this.left = left;
         this.right = right;
     }
 
+    /// <summary>
+    /// Returns a textual representation of the division.
+    /// </summary>
     public override string ToString()
     {
         return $"{Left} / {Right}";
     }
 
+    /// <summary>
+    /// Simplifies the division expression by applying algebraic and constant-folding rules.
+    /// </summary>
     public IMathExpression Simplified()
     {
         IMathExpression simplifiedLeft = Left.Simplified();
@@ -51,6 +79,10 @@ public class DivideOperator : IBinaryOperator
         return new DivideOperator(simplifiedLeft, simplifiedRight);
     }
 
+    /// <summary>
+    /// Computes derivative using the quotient rule: (f/g)' = (f' g - f g') / g^2.
+    /// </summary>
+    /// <param name="varname">The variable name to differentiate with respect to.</param>
     public IMathExpression Derivative(string varname)
     {
         // Quotient rule: (f/g)' = (f' g - f g') / g^2

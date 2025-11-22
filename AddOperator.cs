@@ -1,24 +1,52 @@
 namespace SymSharp;
 
+/// <summary>
+/// Represents the binary addition operator between two expressions.
+/// </summary>
 public class AddOperator : IBinaryOperator
 {
+    /// <summary>
+    /// The left operand.
+    /// </summary>
     private readonly IMathExpression left;
+
+    /// <summary>
+    /// The right operand.
+    /// </summary>
     private readonly IMathExpression right;
 
+    /// <summary>
+    /// Gets the left operand.
+    /// </summary>
     public IMathExpression Left => left;
+
+    /// <summary>
+    /// Gets the right operand.
+    /// </summary>
     public IMathExpression Right => right;
 
+    /// <summary>
+    /// Constructs an addition operator with the specified operands.
+    /// </summary>
+    /// <param name="left">Left operand.</param>
+    /// <param name="right">Right operand.</param>
     public AddOperator(IMathExpression left, IMathExpression right)
     {
         this.left = left;
         this.right = right;
     }
 
+    /// <summary>
+    /// Returns a textual representation of the addition.
+    /// </summary>
     public override string ToString()
     {
         return $"{Left} + {Right}";
     }
 
+    /// <summary>
+    /// Simplifies the addition expression by applying algebraic and constant-folding rules.
+    /// </summary>
     public IMathExpression Simplified()
     {
         IMathExpression simplifiedLeft = Left.Simplified();
@@ -83,6 +111,10 @@ public class AddOperator : IBinaryOperator
         return new AddOperator(simplifiedLeft, simplifiedRight);
     }
 
+    /// <summary>
+    /// The derivative of a sum is the sum of derivatives.
+    /// </summary>
+    /// <param name="varname">The variable name to differentiate with respect to.</param>
     public IMathExpression Derivative(string varname)
     {
         return new AddOperator(Left.Derivative(varname), Right.Derivative(varname)).Simplified();

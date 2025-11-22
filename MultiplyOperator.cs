@@ -1,25 +1,52 @@
 namespace SymSharp;
 
+/// <summary>
+/// Represents binary multiplication between two expressions.
+/// </summary>
 public class MultiplyOperator : IBinaryOperator
 {
+    /// <summary>
+    /// The left operand.
+    /// </summary>
     private readonly IMathExpression left;
+
+    /// <summary>
+    /// The right operand.
+    /// </summary>
     private readonly IMathExpression right;
 
+    /// <summary>
+    /// Gets the left operand.
+    /// </summary>
     public IMathExpression Left => left;
 
+    /// <summary>
+    /// Gets the right operand.
+    /// </summary>
     public IMathExpression Right => right;
 
+    /// <summary>
+    /// Constructs a multiplication operator with the specified operands.
+    /// </summary>
+    /// <param name="left">Left operand.</param>
+    /// <param name="right">Right operand.</param>
     public MultiplyOperator(IMathExpression left, IMathExpression right)
     {
         this.left = left;
         this.right = right;
     }
 
+    /// <summary>
+    /// Returns a textual representation of the multiplication.
+    /// </summary>
     public override string ToString()
     {
         return $"{Left} * {Right}";
     }
 
+    /// <summary>
+    /// Simplifies the multiplication expression by applying algebraic and constant-folding rules.
+    /// </summary>
     public IMathExpression Simplified()
     {
         IMathExpression simplifiedLeft = Left.Simplified();
@@ -74,6 +101,10 @@ public class MultiplyOperator : IBinaryOperator
         return combinedExpression;
     }
 
+    /// <summary>
+    /// Applies the product rule for derivatives: (uv)' = u'v + uv'.
+    /// </summary>
+    /// <param name="varname">The variable name to differentiate with respect to.</param>
     public IMathExpression Derivative(string varname)
     {
         // Product rule: (uv)' = u'v + uv'
