@@ -41,7 +41,7 @@ public class PowerOperator : IMathExpression
     /// </summary>
     public override string ToString()
     {
-        return $"{Left}^{Right}";
+        return $"({Left} ^ {Right})";
     }
 
     /// <summary>

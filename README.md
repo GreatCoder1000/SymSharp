@@ -15,3 +15,7 @@ This library is **STILL IN DEVELOPMENT**, and thus is not *production-ready* qui
 
 * Credit and Link to the repository on GitHub (https://github.com/GreatCoder1000/SymSharp)
 * Test ***THOROUGHLY*** to make sure it handles all cases of interest
+
+## More Information
+
+See [https://greatcoder1000.github.io/SymSharp/](SymSharp's official documentation site) for more information (such as API usage).

@@ -41,7 +41,7 @@ public class DivideOperator : IBinaryOperator
     /// </summary>
     public override string ToString()
     {
-        return $"{Left} / {Right}";
+        return $"({Left} / {Right})";
     }
 
     /// <summary>

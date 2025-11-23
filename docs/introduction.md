@@ -19,13 +19,12 @@ SymSharp lets you:
 ```csharp
 using SymSharp;
 
-var x = new Variable("x");
-var expr = new AddOperator(new MultiplyOperator(new Scalar(2.0), x), new Scalar(3.0));
-var derivative = expr.Derivative("x");
+var y = SymFactory.FromString("2x+3");
+var derivative = y.Derivative("x");
 
-Console.WriteLine(expr);       // 2x + 3
+Console.WriteLine(y);       // ((2 * x) + 3)
 Console.WriteLine(derivative); // 2
 
 ```
 
-SymSharp makes symbolic math... *possible* in C#, and thus the majority of the .NET world.
+SymSharp makes symbolic math easier in C#, and thus the majority of the .NET world.

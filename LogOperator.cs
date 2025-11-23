@@ -39,11 +39,12 @@ public class LogOperator : IUnaryOperator
     {
         IMathExpression simplifiedInner = Inner.Simplified();
 
-        // Case: ln(constant) → evaluate directly
-        if (simplifiedInner is Scalar s)
-        {
-            return new Scalar(Math.Log(s.ToDouble()));
-        }
+        ///// I doubt we need this
+        // // Case: ln(constant) → evaluate directly
+        // if (simplifiedInner is Scalar s)
+        // {
+        //     return new Scalar(Math.Log(s.ToDouble()));
+        // }
 
         // Default: keep symbolic
         return new LogOperator(simplifiedInner);
