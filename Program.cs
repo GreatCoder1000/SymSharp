@@ -58,6 +58,7 @@ while (!exitted)
                     Console.WriteLine("Exitting Sym# CAS Mode 2... ");
                     break;
                 }
+                
                 // Parse the user input into an expression and show its derivative.
                 var y = SymFactory.FromString(yDef);
                 Console.WriteLine($"dy/dx = {y.Derivative("x")}");

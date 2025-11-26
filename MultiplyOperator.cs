@@ -98,6 +98,33 @@ public class MultiplyOperator : IBinaryOperator
             return new MultiplyOperator(simplifiedRight, simplifiedLeft);
         }
 
+        // Distribution!!!
+        if (simplifiedLeft is AddOperator a && (simplifiedRight is Scalar || simplifiedRight is Variable))
+        {
+            return new AddOperator(new MultiplyOperator(a.Left, simplifiedRight), new MultiplyOperator(a.Right, simplifiedRight)).Simplified();
+        }
+
+        // Distribution!!!
+        if (simplifiedRight is AddOperator b && (simplifiedLeft is Scalar || simplifiedLeft is Variable))
+        {
+            return new AddOperator(new MultiplyOperator(b.Left, simplifiedLeft), new MultiplyOperator(b.Right, simplifiedLeft)).Simplified();
+        }
+
+        // Defactor!!
+        if (simplifiedLeft is AddOperator c && simplifiedRight is AddOperator d)
+        {
+            // (c1 + c2)(d1 + d2) = (c1 + c2)d1 + (c1 + c2)d2 = c1d1 + c2d1 + c2d2 + c1d2
+            return new AddOperator(
+                new AddOperator(
+                    new MultiplyOperator(c.Left, d.Left), 
+                    new MultiplyOperator(c.Right, d.Left)
+                ), new AddOperator(
+                    new MultiplyOperator(c.Left, d.Right), 
+                    new MultiplyOperator(c.Right, d.Right)
+                )
+            ).Simplified();
+        }
+
         return combinedExpression;
     }
 
